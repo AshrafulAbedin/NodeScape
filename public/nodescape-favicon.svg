@@ -1,0 +1,17 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#141C2E"/>
+
+  <!-- 3-node ridge, thicker strokes for tiny sizes -->
+  <g stroke="#8A97B0" stroke-width="22" stroke-linecap="round" fill="none">
+    <path d="M112 384 L272 192"/>
+    <path d="M272 192 L416 352"/>
+  </g>
+  <g fill="#EDF2FA">
+    <circle cx="112" cy="384" r="38"/>
+    <circle cx="272" cy="192" r="44"/>
+    <circle cx="416" cy="352" r="38"/>
+  </g>
+
+  <!-- Sun node -->
+  <circle cx="128" cy="140" r="52" fill="#F5B855"/>
+</svg>
